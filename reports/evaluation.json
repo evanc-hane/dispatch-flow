@@ -1,0 +1,48 @@
+{
+  "version": "20260728.003845",
+  "data": {
+    "processed_trips": 23034798,
+    "eta_training_rows": 2000000,
+    "eta_validation_rows": 4346021,
+    "eta_test_rows": 4080458,
+    "demand_training_rows": 3027360,
+    "demand_validation_rows": 788640,
+    "demand_test_rows": 763200
+  },
+  "validation": {
+    "train": "2025-01-01 through 2025-04-30",
+    "validation": "2025-05-01 through 2025-05-31",
+    "test": "2025-06-01 through 2025-06-30",
+    "point_in_time_correct": true
+  },
+  "eta": {
+    "test_metrics": {
+      "mae": 3.6531,
+      "rmse": 6.5494,
+      "p90_absolute_error": 8.3102
+    },
+    "validation_metrics": {
+      "mae": 3.9314,
+      "rmse": 7.0125,
+      "p90_absolute_error": 9.1017
+    },
+    "routing_distance_limitation": "Recorded trip distance is treated as a routing-service estimate; production training requires point-in-time route estimates."
+  },
+  "demand": {
+    "test_metrics": {
+      "mae": 1.3464,
+      "rmse": 3.3286,
+      "wmape": 0.2518
+    },
+    "validation_metrics": {
+      "mae": 1.3651,
+      "rmse": 3.4748,
+      "wmape": 0.2477
+    }
+  },
+  "limitations": [
+    "Taxi trips are a proxy for an on-demand delivery marketplace.",
+    "Courier supply and dispatch outcomes are simulated, not observed.",
+    "The system is an offline benchmark and portfolio project."
+  ]
+}

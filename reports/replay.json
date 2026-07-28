@@ -1,0 +1,11 @@
+{
+  "batches": 100,
+  "orders": 2500,
+  "supply_source": "May 2025 empirical dropoff-zone distribution",
+  "order_source": "June 2025 held-out trips",
+  "optimized_average_pickup_minutes": 7.9262,
+  "greedy_average_pickup_minutes": 8.6635,
+  "pickup_eta_improvement": 0.0851,
+  "optimized_average_cost": 179.3338,
+  "greedy_average_cost": 197.8971
+}

@@ -1,0 +1,10 @@
+{
+  "endpoint": "POST /v1/eta",
+  "environment": "in-process FastAPI TestClient on Windows",
+  "warmup_requests": 20,
+  "measured_requests": 500,
+  "p50_ms": 12.488,
+  "p95_ms": 13.286,
+  "mean_ms": 12.436,
+  "limitations": "This is not a networked production load test."
+}
