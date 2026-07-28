@@ -1,6 +1,6 @@
 # DispatchFlow
 
-[![CI](https://github.com/evanc-hane/dispatchflow/actions/workflows/ci.yml/badge.svg)](https://github.com/evanc-hane/dispatchflow/actions/workflows/ci.yml)
+[![CI](https://github.com/evanc-hane/dispatch-flow/actions/workflows/ci.yml/badge.svg)](https://github.com/evanc-hane/dispatch-flow/actions/workflows/ci.yml)
 [![Python](https://img.shields.io/badge/Python-3.11%2B-3776AB)](https://python.org)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
