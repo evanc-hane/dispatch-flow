@@ -1,0 +1,1 @@
+SELECT CAST(pickup_at AS DATE) AS event_date, pickup_zone AS entity_id, pickup_hour, COUNT(*) AS trips, SUM(duration_minutes) AS duration_minutes, SUM(trip_distance) AS distance_miles FROM trips GROUP BY ALL;

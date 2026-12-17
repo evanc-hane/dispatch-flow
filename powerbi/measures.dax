@@ -1,0 +1,7 @@
+Date = CALENDAR(MIN(Fact[event_date]), MAX(Fact[event_date]))
+
+Total Trips = SUM(Fact[trips])
+
+Mean Trip Minutes = DIVIDE(SUM(Fact[duration_minutes]), [Total Trips])
+
+Mean Distance Miles = DIVIDE(SUM(Fact[distance_miles]), [Total Trips])

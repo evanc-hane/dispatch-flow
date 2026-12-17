@@ -1,0 +1,93 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
+  "name": "19c9189f9ab35488a3db",
+  "position": {
+    "x": 20,
+    "y": 20,
+    "z": 1000,
+    "height": 680,
+    "width": 1240,
+    "tabOrder": 1000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "DailyRank"
+                    }
+                  },
+                  "Property": "event_date"
+                }
+              },
+              "queryRef": "DailyRank.event_date",
+              "nativeQueryRef": "event_date"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "DailyRank"
+                    }
+                  },
+                  "Property": "entity_id"
+                }
+              },
+              "queryRef": "DailyRank.entity_id",
+              "nativeQueryRef": "entity_id"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "DailyRank"
+                    }
+                  },
+                  "Property": "volume"
+                }
+              },
+              "queryRef": "DailyRank.volume",
+              "nativeQueryRef": "volume"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "DailyRank"
+                    }
+                  },
+                  "Property": "daily_rank"
+                }
+              },
+              "queryRef": "DailyRank.daily_rank",
+              "nativeQueryRef": "daily_rank"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "DailyRank"
+                    }
+                  },
+                  "Property": "trailing_7_observed_days"
+                }
+              },
+              "queryRef": "DailyRank.trailing_7_observed_days",
+              "nativeQueryRef": "trailing_7_observed_days"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

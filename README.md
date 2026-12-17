@@ -119,3 +119,7 @@ estimates instead.
 
 Evan Cui — [GitHub](https://github.com/evanc-hane) ·
 [evan.cui1022@gmail.com](mailto:evan.cui1022@gmail.com)
+
+## Power BI
+
+Open the [Power BI project](powerbi/DispatchFlow.pbip) in Power BI Desktop and refresh the embedded aggregate dataset. See [reporting documentation](powerbi/README.md) for data sources, SQL and measures.
